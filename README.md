@@ -1,6 +1,6 @@
 # Sidebar
 
-A lightweight, client-side Fabric mod for **Minecraft 26.3** that customizes the in-game scoreboard sidebar without altering anything else.
+A lightweight, client-side Fabric mod for Minecraft that customizes the in-game scoreboard sidebar without altering anything else.
 
 ## Features
 
