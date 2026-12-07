@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "sidebar",
+  "version": "${version}",
+  "name": "Sidebar",
+  "description": "Lightweight scoreboard sidebar scaling and score number toggling.",
+  "authors": [
+    "hihumanzone"
+  ],
+  "license": "MIT",
+  "icon": "assets/sidebar/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.sidebar.SidebarMod"
+    ],
+    "sodium:config_api_user": [
+      "com.sidebar.config.SodiumConfigEntryPoint"
+    ]
+  },
+  "mixins": [
+    "sidebar.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  },
+  "recommends": {
+    "reeses-sodium-options": ">=2.2.0"
+  }
+}
