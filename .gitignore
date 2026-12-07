@@ -15,6 +15,7 @@ out/
 
 # Run directory
 run/
+logs/
 
 # OS
 .DS_Store
