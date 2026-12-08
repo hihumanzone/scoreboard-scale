@@ -103,9 +103,9 @@ class SodiumConfigEntryPointTest {
         new SodiumConfigEntryPoint().registerConfigLate(builder);
 
         assertEquals("Scoreboard Scale", captured.get("modName"));
-        assertEquals(Identifier.fromNamespaceAndPath("sidebar", "icon.png"), captured.get("icon"));
+        assertEquals(Identifier.fromNamespaceAndPath("scoreboard-scale", "icon.png"), captured.get("icon"));
         assertEquals(2, captured.get("optionCount"));
-        assertEquals(Identifier.fromNamespaceAndPath("sidebar", "scale"), captured.get("intId"));
+        assertEquals(Identifier.fromNamespaceAndPath("scoreboard-scale", "scale"), captured.get("intId"));
         assertEquals(50, captured.get("min"));
         assertEquals(150, captured.get("max"));
         assertEquals(1, captured.get("step"));
@@ -115,7 +115,7 @@ class SodiumConfigEntryPointTest {
         assertNotNull(formatter);
         assertEquals("125%", formatter.format(125).getString());
 
-        assertEquals(Identifier.fromNamespaceAndPath("sidebar", "hide_score_numbers"), captured.get("boolId"));
+        assertEquals(Identifier.fromNamespaceAndPath("scoreboard-scale", "hide_score_numbers"), captured.get("boolId"));
         assertEquals(false, captured.get("boolDefault"));
         assertTrue(captured.get("intStorage") instanceof StorageEventHandler);
         assertTrue(captured.get("boolStorage") instanceof StorageEventHandler);

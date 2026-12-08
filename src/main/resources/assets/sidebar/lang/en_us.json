@@ -1,7 +1,0 @@
-{
-  "sidebar.options.page": "Scoreboard Scale",
-  "sidebar.options.scale.name": "Scoreboard Scale",
-  "sidebar.options.scale.tooltip": "Adjusts the size of the Scoreboard Sidebar from 50% to 150%.",
-  "sidebar.options.hide_score_numbers.name": "Hide Score Numbers",
-  "sidebar.options.hide_score_numbers.tooltip": "Hides the score numbers on the right side of the Scoreboard Sidebar."
-}

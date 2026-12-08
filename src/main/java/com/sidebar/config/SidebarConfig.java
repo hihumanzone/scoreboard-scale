@@ -23,9 +23,9 @@ public final class SidebarConfig {
     public static final int DEFAULT_SCALE = 100;
     public static final boolean DEFAULT_HIDE_SCORE_NUMBERS = false;
 
-    private static final Logger LOGGER = LoggerFactory.getLogger("Sidebar");
+    private static final Logger LOGGER = LoggerFactory.getLogger("Scoreboard Scale");
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
-    private static final String CONFIG_FILE_NAME = "sidebar.json";
+    private static final String CONFIG_FILE_NAME = "scoreboard-scale.json";
 
     private static volatile int scalePercent = DEFAULT_SCALE;
     private static volatile float scaleFactor = 1.0f;
@@ -88,7 +88,7 @@ public final class SidebarConfig {
             setScalePercent(data.scalePercent);
             setHideScoreNumbers(data.hideScoreNumbers);
         } catch (IOException | JsonParseException e) {
-            LOGGER.warn("Failed to read Sidebar config from {}, using defaults", path, e);
+            LOGGER.warn("Failed to read Scoreboard Scale config from {}, using defaults", path, e);
             resetToDefaults();
         }
     }

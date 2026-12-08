@@ -9,7 +9,7 @@ A lightweight, client-side Fabric mod for Minecraft that customizes the in-game 
 
 ## Configuration
 
-Settings are saved to `config/sidebar.json` and integrate into **Options > Video Settings > Scoreboard Scale** when **Reese's Sodium Options** (with **Sodium**) is installed.
+Settings are saved to `config/scoreboard-scale.json` and integrate into **Options > Video Settings > Scoreboard Scale** when **Reese's Sodium Options** (with **Sodium**) is installed.
 
 ## Building from Source
 

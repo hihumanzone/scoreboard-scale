@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "id": "sidebar",
+  "id": "scoreboard-scale",
   "version": "${version}",
   "name": "Scoreboard Scale",
   "description": "Lightweight client-side mod to scale the Scoreboard Sidebar and toggle score numbers.",
@@ -8,7 +8,7 @@
     "hihumanzone"
   ],
   "license": "MIT",
-  "icon": "assets/sidebar/icon.png",
+  "icon": "assets/scoreboard-scale/icon.png",
   "environment": "client",
   "entrypoints": {
     "client": [
@@ -19,7 +19,7 @@
     ]
   },
   "mixins": [
-    "sidebar.mixins.json"
+    "scoreboard-scale.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.20.1",
