@@ -7,13 +7,13 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 
 /**
- * Registers Sidebar options in Options > Video Settings via Reese's Sodium Options / Sodium Config API.
+ * Registers Scoreboard Scale options in Options > Video Settings via Reese's Sodium Options / Sodium Config API.
  */
 public final class SodiumConfigEntryPoint implements ConfigEntryPoint {
     @Override
     public void registerConfigLate(ConfigBuilder builder) {
         builder.registerOwnModOptions()
-                .setName("Sidebar")
+                .setName("Scoreboard Scale")
                 .setIcon(Identifier.fromNamespaceAndPath(SidebarMod.MOD_ID, "icon.png"))
                 .addPage(builder.createOptionPage()
                         .setName(Component.translatable("sidebar.options.page"))

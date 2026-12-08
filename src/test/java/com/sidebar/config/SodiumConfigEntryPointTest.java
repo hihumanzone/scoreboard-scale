@@ -102,7 +102,7 @@ class SodiumConfigEntryPointTest {
 
         new SodiumConfigEntryPoint().registerConfigLate(builder);
 
-        assertEquals("Sidebar", captured.get("modName"));
+        assertEquals("Scoreboard Scale", captured.get("modName"));
         assertEquals(Identifier.fromNamespaceAndPath("sidebar", "icon.png"), captured.get("icon"));
         assertEquals(2, captured.get("optionCount"));
         assertEquals(Identifier.fromNamespaceAndPath("sidebar", "scale"), captured.get("intId"));

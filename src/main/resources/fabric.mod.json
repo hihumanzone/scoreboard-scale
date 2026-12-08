@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "sidebar",
   "version": "${version}",
-  "name": "Sidebar",
-  "description": "Lightweight scoreboard sidebar scaling and score number toggling.",
+  "name": "Scoreboard Scale",
+  "description": "Lightweight client-side mod to scale the Scoreboard Sidebar and toggle score numbers.",
   "authors": [
     "hihumanzone"
   ],
