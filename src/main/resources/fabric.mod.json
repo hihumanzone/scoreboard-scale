@@ -27,6 +27,6 @@
     "java": ">=25"
   },
   "recommends": {
-    "reeses-sodium-options": ">=2.2.0"
+    "sodium": ">=0.9.0"
   }
 }

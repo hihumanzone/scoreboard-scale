@@ -7,7 +7,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 
 /**
- * Registers Scoreboard Scale options in Options > Video Settings via Reese's Sodium Options / Sodium Config API.
+ * Registers Scoreboard Scale options in Options > Video Settings via the Sodium Config API.
  */
 public final class SodiumConfigEntryPoint implements ConfigEntryPoint {
     @Override

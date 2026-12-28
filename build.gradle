@@ -15,26 +15,18 @@ repositories {
 		name = "CaffeineMC"
 		url = "https://maven.caffeinemc.net/releases"
 	}
-	maven {
-		name = "Modrinth"
-		url = "https://api.modrinth.com/maven"
-		content {
-			includeGroup "maven.modrinth"
-		}
-	}
 }
 
 dependencies {
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
 
-	// Sodium Config API (compile-only; Reese's Sodium Options + Sodium provide the Options > Video Settings screen)
+	// Sodium Config API (compile-only; Sodium provides the Options > Video Settings screen)
 	compileOnly "net.caffeinemc:sodium-fabric-api:${project.sodium_api_version}"
 	testImplementation "net.caffeinemc:sodium-fabric-api:${project.sodium_api_version}"
 
 	// Local dev runtime testing in Video Settings
 	localRuntime "net.caffeinemc:sodium-fabric:${project.sodium_version}"
-	localRuntime "maven.modrinth:reeses-sodium-options:${project.rso_version}"
 
 	testImplementation "org.junit.jupiter:junit-jupiter:5.11.4"
 	testRuntimeOnly "org.junit.platform:junit-platform-launcher"
